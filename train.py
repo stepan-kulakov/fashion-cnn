@@ -14,7 +14,7 @@ from torchvision import datasets, transforms
 
 SEED = 42
 BATCH_SIZE = 64
-EPOCHS = 5
+EPOCHS = 10
 LEARNING_RATE = 0.001
 SAMPLE_COUNT = 12
 
